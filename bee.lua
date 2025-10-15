@@ -1,0 +1,1 @@
+local v0=game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("ItemPackageEvent");while task.wait(0.1) do v0:InvokeServer("Purchase",{Type="MagicBean",Category="Eggs",Amount=2 -1 });end
